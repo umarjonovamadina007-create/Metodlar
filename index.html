@@ -1,0 +1,40 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+ </head>
+ <body>
+  <h1 class="text-3xl font-bold mb-5">JADVAL O'quvchilar</h1>
+
+  <div class="flex gap-2 mb-6 flex-wrap">
+    <input id="search" oninput="showUsers()"
+      placeholder="Search users"
+      class="border p-2 rounded">
+
+    <select id="age" onchange="showUsers()" class="border p-2 rounded">
+      <option value="all">Barchasi</option>
+      <option value="big">20 yoshdan kattalar</option>
+      <option value="small">20 yoshdan kichiklar</option>
+    </select>
+
+    <select id="status" onchange="showUsers()" class="border p-2 rounded">
+      <option value="all">Barchasi</option>
+      <option value="student">O'quvchi</option>
+      <option value="not">O'quvchi emas</option>
+    </select>
+
+    <select id="sort" onchange="showUsers()" class="border p-2 rounded">
+      <option value="az">A-Z</option>
+      <option value="za">Z-A</option>
+    </select>
+  </div>
+
+  <div id="users" class="space-y-5"></div>
+
+
+
+<script src="script.js"></script>
+ </body>
+ </html>
